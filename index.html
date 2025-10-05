@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanchonete Delícia | Os Melhores Lanches da Cidade</title>
+  <link rel="stylesheet" href="lanche2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <h1>Lanchonete Delícia</h1>
+    <p>O sabor que conquista todos os dias!</p>
+    <a href="cardapio.html" class="cta-button">Ver Cardápio</a>
+  </div>
+  <div class="header-wave">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
+      <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
+      <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="shape-fill"></path>
+    </svg>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-container">
+    <div class="logo">
+      <i class="fas fa-hamburger"></i>
+      <span>Lanchonete Delícia</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="sobre.html">Sobre Nós</a>
+      <a href="contato.html">Contato</a>
+    </div>
+    <div class="mobile-menu">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<section id="home">
+  <div class="container">
+    <h2>Bem-vindo à Lanchonete Delícia!</h2>
+    <p>Aqui você encontra os melhores lanches da cidade, feitos com ingredientes frescos e muito amor. Experimente nossos combos e promoções especiais!</p>
+    
+    <div class="features">
+      <div class="feature">
+        <i class="fas fa-clock"></i>
+        <h3>Aberto até Tarde</h3>
+        <p>Funcionamos até às 23h todos os dias</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-shipping-fast"></i>
+        <h3>Delivery Rápido</h3>
+        <p>Entregamos em até 30 minutos</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-tags"></i>
+        <h3>Promoções Diárias</h3>
+        <p>Descontos especiais todos os dias</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="destaques">
+  <div class="container">
+    <h2>Destaques da Semana</h2>
+    <p>Confira nossos lanches mais pedidos!</p>
+    
+    <div class="cardapio">
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=400&q=80" alt="Hambúrguer Clássico">
+          <div class="lanche-badge">Mais Pedido</div>
+        </div>
+        <div class="lanche-info">
+          <h3>Hambúrguer Clássico</h3>
+          <p>Pão, hambúrguer, queijo, alface e tomate</p>
+          <div class="lanche-price">
+            <span>R$ 15,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Hambúrguer%20Clássico" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <img src="https://images.unsplash.com/photo-1551782450-17144efb9c50?auto=format&fit=crop&w=400&q=80" alt="X-Bacon">
+        </div>
+        <div class="lanche-info">
+          <h3>X-Bacon</h3>
+          <p>Pão, hambúrguer, queijo, bacon e maionese</p>
+          <div class="lanche-price">
+            <span>R$ 22,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Bacon" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80" alt="Batata Frita">
+        </div>
+        <div class="lanche-info">
+          <h3>Batata Frita</h3>
+          <p>Porção de batata frita crocante</p>
+          <div class="lanche-price">
+            <span>R$ 10,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Batata%20Frita" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="cardapio.html" class="cta-button">Ver Cardápio Completo</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Lanchonete Delícia</h3>
+        <p>O sabor que conquista todos os dias!</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Links Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cardapio.html">Cardápio</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Horário de Funcionamento</h3>
+        <p>Segunda a Domingo: 10h às 23h</p>
+        <p>Delivery: 11h às 22h</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Lanchonete Delícia. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="whatsapp-float">
+  <a href="https://wa.me/5589994204909" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<script src="lanche2.js"></script>
+</body>
+</html>

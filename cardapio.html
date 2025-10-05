@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio | Lanchonete Delícia</title>
+  <link rel="stylesheet" href="lanche2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <h1>Cardápio Delícia</h1>
+    <p>Confira nossas delícias e faça seu pedido!</p>
+    <a href="https://wa.me/5589994204909" class="cta-button" target="_blank">Pedir pelo WhatsApp</a>
+  </div>
+  <div class="header-wave">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
+      <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
+      <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="shape-fill"></path>
+    </svg>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-container">
+    <div class="logo">
+      <i class="fas fa-hamburger"></i>
+      <span>Lanchonete Delícia</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="sobre.html">Sobre Nós</a>
+      <a href="contato.html">Contato</a>
+    </div>
+    <div class="mobile-menu">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<section id="cardapio">
+  <div class="container">
+    <h2>Nosso Cardápio</h2>
+    <p>Confira nossas delícias e faça seu pedido pelo WhatsApp!</p>
+    
+    <div class="cardapio-filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="hamburguer">Hambúrgueres</button>
+      <button class="filter-btn" data-filter="acompanhamento">Acompanhamentos</button>
+      <button class="filter-btn" data-filter="bebida">Bebidas</button>
+    </div>
+    
+    <div class="cardapio">
+      
+      <!-- HAMBÚRGUERES (12 opções) -->
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-hamburger"></i>
+          </div>
+          <div class="lanche-badge">Mais Pedido</div>
+        </div>
+        <div class="lanche-info">
+          <h3>Hambúrguer Clássico</h3>
+          <p>Pão, hambúrguer, queijo, alface e tomate</p>
+          <div class="lanche-price">
+            <span>R$ 15,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Hambúrguer%20Clássico" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-burger"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Salada</h3>
+          <p>Pão, hambúrguer, queijo, presunto, alface e tomate</p>
+          <div class="lanche-price">
+            <span>R$ 18,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Salada" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-cheese"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Cheeseburguer</h3>
+          <p>Pão, dois hambúrgueres, queijo cheddar</p>
+          <div class="lanche-price">
+            <span>R$ 20,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Cheeseburguer" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-bacon"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Bacon</h3>
+          <p>Pão, hambúrguer, queijo, bacon e maionese</p>
+          <div class="lanche-price">
+            <span>R$ 22,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Bacon" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Tudo</h3>
+          <p>Pão, 2 hambúrgueres, queijo, presunto, bacon, ovo, alface, tomate</p>
+          <div class="lanche-price">
+            <span>R$ 28,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Tudo" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-drumstick-bite"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Frango</h3>
+          <p>Pão, frango grelhado, queijo, alface, tomate e maionese</p>
+          <div class="lanche-price">
+            <span>R$ 19,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Frango" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-pepper-hot"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Calabresa</h3>
+          <p>Pão, hambúrguer, calabresa, queijo, cebola e maionese</p>
+          <div class="lanche-price">
+            <span>R$ 21,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Calabresa" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-egg"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Egg</h3>
+          <p>Pão, hambúrguer, queijo, ovo, alface e tomate</p>
+          <div class="lanche-price">
+            <span>R$ 17,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Egg" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-bread-slice"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Burguer</h3>
+          <p>Pão, hambúrguer, queijo, presunto e maionese</p>
+          <div class="lanche-price">
+            <span>R$ 16,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Burguer" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Salada Bacon</h3>
+          <p>Pão, hambúrguer, queijo, bacon, alface, tomate e maionese</p>
+          <div class="lanche-price">
+            <span>R$ 24,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Salada%20Bacon" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-fire"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Picanha</h3>
+          <p>Pão, hambúrguer de picanha, queijo, alface e tomate</p>
+          <div class="lanche-price">
+            <span>R$ 26,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Picanha" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="hamburguer">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>X-Delícia Especial</h3>
+          <p>Pão especial, 2 hambúrgueres, queijo, bacon, ovo, alface, tomate</p>
+          <div class="lanche-price">
+            <span>R$ 30,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20X-Delícia%20Especial" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- ACOMPANHAMENTOS (12 opções) -->
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-french-fries"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Batata Frita</h3>
+          <p>Porção de batata frita crocante</p>
+          <div class="lanche-price">
+            <span>R$ 10,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Batata%20Frita" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-ring"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Onion Rings</h3>
+          <p>Anéis de cebola empanados e crocantes</p>
+          <div class="lanche-price">
+            <span>R$ 12,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Onion%20Rings" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-potato"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Batata Rústica</h3>
+          <p>Batata com casca temperada e assada</p>
+          <div class="lanche-price">
+            <span>R$ 14,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Batata%20Rústica" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-square"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Polenta Frita</h3>
+          <p>Porção de polenta frita crocante</p>
+          <div class="lanche-price">
+            <span>R$ 11,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Polenta%20Frita" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-root"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Mandioca Frita</h3>
+          <p>Porção de mandioca frita com tempero</p>
+          <div class="lanche-price">
+            <span>R$ 13,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Mandioca%20Frita" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Salada Caesar</h3>
+          <p>Alface, croutons, parmesão e molho caesar</p>
+          <div class="lanche-price">
+            <span>R$ 16,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Salada%20Caesar" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-drumstick-bite"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Nuggets</h3>
+          <p>10 unidades de nuggets de frango</p>
+          <div class="lanche-price">
+            <span>R$ 15,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Nuggets" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-fish"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Anéis de Lula</h3>
+          <p>Porção de anéis de lula empanados</p>
+          <div class="lanche-price">
+            <span>R$ 25,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Anéis%20de%20Lula" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-water"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Isca de Peixe</h3>
+          <p>Porção de iscas de peixe empanadas</p>
+          <div class="lanche-price">
+            <span>R$ 22,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Isca%20de%20Peixe" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-piggy-bank"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Torresmo</h3>
+          <p>Porção de torresmo crocante</p>
+          <div class="lanche-price">
+            <span>R$ 18,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Torresmo" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-cheese"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Mussarela Empanada</h3>
+          <p>Porção de mussarela empanada e derretida</p>
+          <div class="lanche-price">
+            <span>R$ 17,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Mussarela%20Empanada" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="acompanhamento">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-bacon"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Bacon Crocante</h3>
+          <p>Porção de bacon frito crocante</p>
+          <div class="lanche-price">
+            <span>R$ 20,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Bacon%20Crocante" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- BEBIDAS (12 opções) -->
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-wine-bottle"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Refrigerante</h3>
+          <p>Lata 350ml - Coca-Cola, Guaraná, Fanta</p>
+          <div class="lanche-price">
+            <span>R$ 5,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Refrigerante" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-glass-whiskey"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Suco Natural</h3>
+          <p>Laranja, Limão, Maracujá ou Abacaxi (500ml)</p>
+          <div class="lanche-price">
+            <span>R$ 8,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Suco%20Natural" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-tint"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Água Mineral</h3>
+          <p>Garrafa 500ml com ou sem gás</p>
+          <div class="lanche-price">
+            <span>R$ 4,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Água%20Mineral" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-coconut"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Água de Coco</h3>
+          <p>Copo 500ml - Natural ou Industrializada</p>
+          <div class="lanche-price">
+            <span>R$ 7,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Água%20de%20Coco" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-ice-cream"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Milkshake</h3>
+          <p>Chocolate, Morango ou Baunilha (400ml)</p>
+          <div class="lanche-price">
+            <span>R$ 12,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Milkshake" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-mug-hot"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Chá Gelado</h3>
+          <p>Pêssego, Limão ou Manga (500ml)</p>
+          <div class="lanche-price">
+            <span>R$ 6,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Chá%20Gelado" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-blender"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Vitamina</h3>
+          <p>Banana, Morango ou Frutas Vermelhas (400ml)</p>
+          <div class="lanche-price">
+            <span>R$ 10,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Vitamina" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Energético</h3>
+          <p>Red Bull, Monster ou Fusion (250ml)</p>
+          <div class="lanche-price">
+            <span>R$ 9,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Energético" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-coffee"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Café Expresso</h3>
+          <p>Café expresso tradicional ou duplo</p>
+          <div class="lanche-price">
+            <span>R$ 4,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Café%20Expresso" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-beer"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Cerveja</h3>
+          <p>Long neck 355ml - Brahma, Skol, Heineken</p>
+          <div class="lanche-price">
+            <span>R$ 8,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Cerveja" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-wine-glass-alt"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Vinho</h3>
+          <p>Taça de vinho tinto ou branco (180ml)</p>
+          <div class="lanche-price">
+            <span>R$ 15,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20uma%20Taça%20de%20Vinho" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lanche" data-category="bebida">
+        <div class="lanche-img">
+          <div class="lanche-icon">
+            <i class="fas fa-cocktail"></i>
+          </div>
+        </div>
+        <div class="lanche-info">
+          <h3>Drink Especial</h3>
+          <p>Caipirinha, Mojito ou Drink da Casa</p>
+          <div class="lanche-price">
+            <span>R$ 18,00</span>
+            <a class="whatsapp-btn" href="https://wa.me/5589994204909?text=Quero%20pedir%20um%20Drink%20Especial" target="_blank">
+              <i class="fab fa-whatsapp"></i> Pedir
+            </a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Lanchonete Delícia</h3>
+        <p>O sabor que conquista todos os dias!</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Links Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cardapio.html">Cardápio</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Horário de Funcionamento</h3>
+        <p>Segunda a Domingo: 10h às 23h</p>
+        <p>Delivery: 11h às 22h</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Lanchonete Delícia. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="whatsapp-float">
+  <a href="https://wa.me/5589994204909" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<script src="lanche2.js"></script>
+</body>
+</html>
